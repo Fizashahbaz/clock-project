@@ -1,0 +1,30 @@
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  background-color:#da627d;
+ 
+ 
+}
+.clock{
+background-color: #f19aa2;
+    height: 300px; 
+      width: 100%;            
+      max-width: 900px;        
+    flex-direction: column;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+
+}
+
+#time{
+font-size: 50px;
+font-weight: bold;
+
+}
