@@ -21,10 +21,29 @@ background-color: #f19aa2;
     border-radius: 20px;
     box-shadow: 0 0 10px rgba(0,0,0,0.5);
 
+
 }
 
 #time{
 font-size: 50px;
 font-weight: bold;
 
+}
+
+/* .border{
+  border-radius: 0% 100% 4% 96% / 7% 100% 0% 93% ;
+height: 400px;
+width: 400px;
+  background-color: maroon;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+} */
+
+@media (max-width: 768px) and (min-width: 280px) {
+.clock{
+  text-align: center;
+  align-items: center;
+}
 }
